@@ -375,6 +375,23 @@ Every top repo cited here is minted into a reusable **agentic skill** + a knowle
 
 ---
 
+## 🛰️ Frontier Radar
+
+_The latest surfaced from the people we follow via open arXiv/GitHub APIs (`scripts/track.py`, refreshed weekly). Surname-matched — verify the author._
+
+| Researcher | Most recent work | Date |
+|-----------|------------------|------|
+| Caiming Xiong | [Scaling Mixture-of-Experts Image Generators with Better Representations](http://arxiv.org/abs/2611.41781v1) | 2026-11-30 |
+| Chris Lu | [Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics](http://arxiv.org/abs/2611.41900v1) | 2026-11-30 |
+| Cong Lu | [Kinetic and Clock Uncertainty Relations in General Non-Markovian Jump Dynamics](http://arxiv.org/abs/2611.41900v1) | 2026-11-30 |
+| David Ha | [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](http://arxiv.org/abs/2611.41903v1) | 2026-11-30 |
+| Jenny Zhang | [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](http://arxiv.org/abs/2611.41909v1) | 2026-11-30 |
+| Jianguo Zhang | [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](http://arxiv.org/abs/2611.41909v1) | 2026-11-30 |
+| Minqi Jiang | [FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work](http://arxiv.org/abs/2611.41685v1) | 2026-11-30 |
+| Robert Tjarko Lange | [Covariance Structures and Transport Regimes in Stochastic Convection](http://arxiv.org/abs/2611.41098v1) | 2026-11-30 |
+
+---
+
 ## 📅 Timeline: Key Milestones
 
 ```
