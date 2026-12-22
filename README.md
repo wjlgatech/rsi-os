@@ -375,6 +375,23 @@ Every top repo cited here is minted into a reusable **agentic skill** + a knowle
 
 ---
 
+## 🛰️ Frontier Radar
+
+_The latest surfaced from the people we follow via open arXiv/GitHub APIs (`scripts/track.py`, refreshed weekly). Surname-matched — verify the author._
+
+| Researcher | Most recent work | Date |
+|-----------|------------------|------|
+| Caiming Xiong | [VAE-Loop: Reducing Reconstruction Drift in Autoencoders via Efficient Inference-Time Scaling](http://arxiv.org/abs/2612.35139v1) | 2026-12-21 |
+| Chris Lu | [Volume oscillations sustain more replicating templates than any equilibrium in a reversible autocatalytic network](http://arxiv.org/abs/2612.35522v1) | 2026-12-21 |
+| Cong Lu | [Volume oscillations sustain more replicating templates than any equilibrium in a reversible autocatalytic network](http://arxiv.org/abs/2612.35522v1) | 2026-12-21 |
+| David Ha | [TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models](http://arxiv.org/abs/2612.35525v1) | 2026-12-21 |
+| Jenny Zhang | [Driving-LRM: 4D Large Reconstruction Model for Driving Scenes](http://arxiv.org/abs/2612.35513v1) | 2026-12-21 |
+| Jianguo Zhang | [Driving-LRM: 4D Large Reconstruction Model for Driving Scenes](http://arxiv.org/abs/2612.35513v1) | 2026-12-21 |
+| Mingchen Zhuge | [Search for the magnetic-dipole transition $h_{c} \to γχ_{c0}$ at BESIII](http://arxiv.org/abs/2612.34961v1) | 2026-12-21 |
+| Minqi Jiang | [Super- to Subradiance - Catch and Release in a Programmable Atomic Array](http://arxiv.org/abs/2612.35481v1) | 2026-12-21 |
+
+---
+
 ## 📅 Timeline: Key Milestones
 
 ```
